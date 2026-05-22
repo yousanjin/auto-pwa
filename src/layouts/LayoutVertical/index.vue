@@ -52,5 +52,9 @@ const activeMenu = computed(() => (route.meta.activeMenu ? route.meta.activeMenu
 </script>
 
 <style scoped lang="scss">
+<<<<<<< HEAD
 @import "./index.scss";
+=======
+@use "./index.scss" as *;
+>>>>>>> 217841c (feat:init project)
 </style>

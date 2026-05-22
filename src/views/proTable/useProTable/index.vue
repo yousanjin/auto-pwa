@@ -125,7 +125,11 @@ const columns = reactive<ColumnProps<User.ResUserList>[]>([
   {
     prop: "username",
     label: "用户姓名",
+<<<<<<< HEAD
     search: { el: "input", tooltip: "我是搜索提示" },
+=======
+    search: { el: "input", tooltip: "我是搜索提示", props: { placeholder: "请输入用户姓名" } },
+>>>>>>> 217841c (feat:init project)
     render: scope => {
       return (
         <el-button type="primary" link onClick={() => ElMessage.success("我是通过 tsx 语法渲染的内容")}>

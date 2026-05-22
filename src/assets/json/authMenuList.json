@@ -16,6 +16,38 @@
       }
     },
     {
+<<<<<<< HEAD
+=======
+      "path": "/pwa",
+      "name": "pwa",
+      "meta": {
+        "icon": "Help",
+        "title": "PWA",
+        "isLink": "",
+        "isHide": false,
+        "isFull": true,
+        "isAffix": false,
+        "isKeepAlive": true
+      },
+      "children": [
+        {
+          "path": "/pwa/appManege",
+          "name": "appManege",
+          "component": "/pwa/appManege/index",
+          "meta": {
+            "icon": "Aim",
+            "title": "App管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false,
+            "isKeepAlive": true
+          }
+        }
+      ]
+    },
+    {
+>>>>>>> 217841c (feat:init project)
       "path": "/dataScreen",
       "name": "dataScreen",
       "component": "/dataScreen/index",

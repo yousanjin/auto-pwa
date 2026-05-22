@@ -33,7 +33,12 @@ export default defineConfig(({ mode }: ConfigEnv): UserConfig => {
     css: {
       preprocessorOptions: {
         scss: {
+<<<<<<< HEAD
           additionalData: `@import "@/styles/var.scss";`
+=======
+          api: "modern",
+          additionalData: `@use "@/styles/var.scss" as *;`
+>>>>>>> 217841c (feat:init project)
         }
       }
     },
